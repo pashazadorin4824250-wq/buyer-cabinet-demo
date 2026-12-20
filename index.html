@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6f8">
+  <title>Заявка № 853933 — Форма</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#request" aria-label="Форма — главная"><span class="brand-mark">Ф</span><span>Форма<small>инженерные поставки</small></span></a>
+    <nav aria-label="Основная навигация"><a class="active" href="#request">Мои заявки</a><a href="#items">Товары</a><a href="#payer">Реквизиты</a></nav>
+    <a class="help" href="mailto:buyer@example.com"><span class="help-icon">?</span>Помощь</a>
+  </header>
+
+  <main id="request">
+    <div class="page-heading"><div><div class="breadcrumbs"><a href="#request">Мои заявки</a><span>/</span><b>Заявка № 853933</b></div><h1>Заявка № 853933</h1><p>Создана 18 декабря 2026 · Плательщик: ООО Учебный покупатель</p></div><span class="status-pill"><i></i><span id="status-label">Подбираем товары</span></span></div>
+
+    <section class="card progress-card" aria-label="Этапы обработки заявки">
+      <div class="section-title"><div><h2>Статус заявки</h2><p id="stage-explainer">Подбираем товары у поставщиков. Когда подбор завершится, подготовим предложение и счёт.</p></div><label class="demo-select"><span>Демо:</span><select id="stage"><option value="matching">Подбор товаров</option><option value="ready">Предложение готово</option><option value="shipping">Передано в отгрузку</option></select></label></div>
+      <div class="steps" id="steps">
+        <div class="step done"><span class="step-icon">✓</span><div><b>Заявка получена</b><small>18 декабря</small></div></div><span class="connector done"></span>
+        <div class="step current"><span class="step-icon">2</span><div><b>Подбор товаров</b><small>9 из 10 подобрано</small></div></div><span class="connector"></span>
+        <div class="step"><span class="step-icon">3</span><div><b>Предложение</b><small>Счёт и согласование</small></div></div><span class="connector"></span>
+        <div class="step"><span class="step-icon">4</span><div><b>Отгрузка</b><small>После оплаты</small></div></div>
+      </div>
+      <div class="progress-note"><span class="info-icon">i</span><span><b>Нужно ли что-то сделать?</b> Пока нет — мы уточняем наличие по последней позиции. Оплата будет отдельным этапом после вашего согласия с предложением.</span></div>
+    </section>
+
+    <div class="columns">
+      <section class="card products" id="items">
+        <div class="section-title product-title"><div><h2>Товары в заявке</h2><p>Показываем исходное наименование и подобранный товар поставщика</p></div><span class="count-pill">10 позиций · <b>9 подобрано</b></span></div>
+        <div class="table-scroll" role="region" aria-label="Список товарных позиций" tabindex="0">
+          <div class="table-labels"><span>НАИМЕНОВАНИЕ</span><span>ПОСТАВЩИК</span><span>КОЛИЧЕСТВО</span><span>СУММА</span></div>
+          <div id="items-list" class="items-list"></div>
+        </div>
+        <div class="estimate-note"><span class="info-icon">i</span><span><b>Сумма предварительная.</b> Одна позиция ещё без предложения поставщика, поэтому итог может измениться.</span></div>
+      </section>
+
+      <aside class="sidebar">
+        <section class="card total-card">
+          <div class="section-title compact"><div><h2>Предварительный итог</h2><p>По 9 подобранным позициям</p></div></div>
+          <div class="total-amount" id="total">131 786 <small>₽</small></div>
+          <div class="total-meta"><span><i class="green-dot"></i>9 позиций оценено</span><span>1 ожидает цену</span></div>
+          <a class="invoice-button" href="invoice-demo.pdf" download="Счет-DEMO-853933.pdf"><span class="pdf-icon">PDF</span><span><b>Скачать счёт</b><small>Учебный документ</small></span><span class="arrow">↓</span></a>
+          <p class="invoice-warning">Учебный счёт. Не предназначен для оплаты.</p>
+        </section>
+        <section class="card payer-card" id="payer">
+          <div class="section-title compact"><div><h2>Плательщик</h2><p>Данные для счёта</p></div><span class="verified" title="Реквизиты проверены">✓</span></div>
+          <b class="payer-name">ООО Учебный покупатель</b>
+          <dl><div><dt>ИНН</dt><dd>0000000000</dd></div><div><dt>КПП</dt><dd>000000000</dd></div><div class="address"><dt>Адрес</dt><dd>Учебный адрес, дом 0</dd></div></dl>
+          <a class="email" href="mailto:buyer@example.com">buyer@example.com</a>
+          <small class="fictional">Учебные реквизиты · вымышленные данные</small>
+        </section>
+      </aside>
+    </div>
+    <footer><span>Форма · инженерные поставки</span><span>Демонстрационный кабинет · данные учебные</span></footer>
+  </main>
+  <a class="help-float" href="mailto:buyer@example.com" aria-label="Есть вопрос по заявке? Написать менеджеру"><span class="help-float-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-2.5 2v-5.2A7.5 7.5 0 1 1 20 11.5Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 10a2.15 2.15 0 1 1 3.7 1.5c-.65.65-1.2.95-1.2 1.75M11.5 16h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><span>Помощь по заявке</span></a>
+  <script src="app.js"></script>
+</body>
+</html>
