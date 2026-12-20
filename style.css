@@ -40,3 +40,51 @@ main{max-width:1240px;padding-top:32px}
 @media(max-width:700px){.table-labels{display:grid}}
 .help-float{position:fixed;z-index:30;right:12px;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:10px;padding:12px 9px;background:#287b4b;color:#fff;text-decoration:none;border-radius:10px;box-shadow:0 4px 14px #183d2830;font-size:11px;font-weight:600;writing-mode:vertical-rl;transition:background .15s,transform .15s}.help-float:hover{background:#21683f;transform:translateY(-50%) translateX(-2px)}.help-float-icon{width:24px;height:24px;display:grid;place-items:center;border:1px solid #ffffff80;border-radius:50%;font-size:14px;font-weight:700}.help-float:focus-visible{outline:3px solid #98c9a7;outline-offset:3px}@media(max-width:700px){.help-float{right:12px;top:auto;bottom:16px;transform:none;width:46px;height:46px;padding:0;justify-content:center;gap:0;border-radius:50%;box-shadow:0 4px 14px #183d2840}.help-float:hover{transform:translateY(-2px)}.help-float span:last-child{display:none}.help-float-icon{width:26px;height:26px}}
 .help-float-icon{writing-mode:horizontal-tb;transform:none;flex:none;display:grid;place-items:center}.help-float-icon svg{display:block;width:19px;height:19px;overflow:visible}.help-float{animation:help-breathe 3.2s ease-in-out infinite}@keyframes help-breathe{0%,100%{box-shadow:0 4px 14px #183d2830}50%{box-shadow:0 0 0 6px #287b4b22,0 4px 14px #183d2830}}@media(max-width:700px){.help-float{animation:help-breathe-mobile 3.2s ease-in-out infinite}@keyframes help-breathe-mobile{0%,100%{box-shadow:0 4px 14px #183d2840}50%{box-shadow:0 0 0 6px #287b4b22,0 4px 14px #183d2840}}}.help-float:hover{animation:none}@media(prefers-reduced-motion:reduce){.help-float{animation:none;transition:none}}
+
+/* Mobile: comfortable controls and one shared grid for table headings and rows. */
+.table-hint{display:none}
+@media(max-width:700px){
+  html,body{max-width:100%;overflow-x:hidden}
+  main{width:auto;margin:0;padding:18px 12px 26px}
+  .topbar{min-height:64px;height:auto;padding:10px 14px}
+  .brand{min-height:44px}
+  .help{min-width:44px;min-height:44px;justify-content:center}
+  .help-icon{width:28px;height:28px}
+  .demo-select select{min-height:44px;font-size:14px;padding:8px 32px 8px 12px}
+  .status-pill{min-height:40px;font-size:13px}
+  .progress-note{font-size:12px;line-height:1.5;padding:12px}
+  .sidebar{grid-template-columns:minmax(0,1fr);gap:10px;order:-1}
+  .total-card,.payer-card{grid-row:auto;padding:16px}
+  .compact h2{font-size:16px}
+  .compact p,.payer-name{font-size:13px}
+  .total-amount{font-size:30px}
+  .total-meta{font-size:12px;flex-direction:row}
+  .invoice-button{min-height:56px;padding:12px 14px;gap:12px}
+  .invoice-button b{font-size:14px}
+  .invoice-button small{font-size:11px}
+  .invoice-warning{font-size:11px}
+  .payer-card dt{font-size:11px}
+  .payer-card dd,.email{font-size:13px}
+  .table-scroll{display:block;width:100%;max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+  .table-labels,.item{box-sizing:border-box;width:680px;min-width:680px;grid-template-columns:200px 250px 90px 100px;column-gap:8px;padding-left:14px;padding-right:14px}
+  .table-labels{display:grid;align-items:center;min-height:42px;font-size:10px}
+  .items-list{width:680px;min-width:680px;padding:0}
+  .item,.item-wait{min-height:74px;padding-top:13px;padding-bottom:13px;margin:0;border-radius:0}
+  .item-source{font-size:12px;max-width:none}
+  .item-supplier{font-size:12px}
+  .item-supplier small{font-size:10px}
+  .item-qty{font-size:12px;text-align:left;white-space:nowrap}
+  .item-cost{text-align:right;white-space:nowrap}
+  .item-cost strong{font-size:13px}
+  .item-cost small{font-size:10px}
+  .wait-chip{white-space:normal;max-width:150px}
+  .table-hint{display:block;margin:7px 14px 0;color:#75818b;font-size:11px}
+  .help-float{width:54px;height:54px;right:12px;bottom:max(14px,env(safe-area-inset-bottom))}
+  footer{font-size:10px;line-height:1.4}
+}
+@media(max-width:390px){
+  main{padding-left:10px;padding-right:10px}
+  .product-title{align-items:flex-start;gap:8px}
+  .product-title .count-pill{white-space:normal;max-width:130px;line-height:1.35}
+  .steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
