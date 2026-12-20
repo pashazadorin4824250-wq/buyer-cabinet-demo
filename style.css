@@ -88,3 +88,36 @@ main{max-width:1240px;padding-top:32px}
   .product-title .count-pill{white-space:normal;max-width:130px;line-height:1.35}
   .steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 }
+
+/* Real phone layout: product rows become labeled cards instead of a shrunken table. */
+@media(max-width:700px){
+  .table-scroll{overflow:visible;width:100%;max-width:100%;padding:0}
+  .table-labels{display:none}
+  .items-list{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;width:auto;min-width:0;padding:12px}
+  .item,.item-wait{
+    display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;column-gap:12px;row-gap:10px;
+    width:100%;min-width:0;min-height:0;margin:0;padding:14px;
+    background:#fff;border:1px solid #e5e9ed;border-radius:10px;box-shadow:0 1px 3px #1d2b3510
+  }
+  .item-source{grid-column:1/-1;max-width:none;font-size:14px;line-height:1.4}
+  .item-source::before{content:"В ЗАЯВКЕ";display:block;margin-bottom:4px;color:#87929c;font-size:9px;font-weight:700;letter-spacing:.06em}
+  .item-supplier{grid-column:1/-1;align-self:auto;min-width:0;font-size:13px;line-height:1.4;color:#34453b}
+  .item-supplier::before{content:"ПОСТАВЩИК";display:block;margin-bottom:4px;color:#87929c;font-size:9px;font-weight:700;letter-spacing:.06em}
+  .item-supplier b{font-size:13px}
+  .item-supplier small{margin-top:4px;font-size:11px;line-height:1.4;overflow-wrap:anywhere}
+  .item-qty{grid-column:1;grid-row:auto;text-align:left;white-space:normal;font-size:13px;color:#34414b}
+  .item-qty::before{content:"КОЛИЧЕСТВО";display:block;margin-bottom:3px;color:#87929c;font-size:9px;font-weight:700;letter-spacing:.06em}
+  .item-cost{grid-column:2;grid-row:auto;display:block;text-align:right;white-space:nowrap;padding:0}
+  .item-cost::before{content:"СУММА";display:block;margin-bottom:3px;color:#87929c;font-size:9px;font-weight:700;letter-spacing:.06em}
+  .item-cost strong{font-size:15px}
+  .item-cost small{display:block;margin-top:2px;font-size:10px}
+  .item-wait{background:#fffaf2;border-color:#f0dfbe}
+  .item-wait .item-supplier::before{content:"СТАТУС ПОДБОРА"}
+  .item-wait .item-supplier{color:#765c2e}
+  .wait-chip{white-space:normal;max-width:none;padding:5px 8px;font-size:11px}
+  .item-wait .item-qty{grid-column:1}
+  .item-wait .item-cost{grid-column:2}
+  .table-hint{display:none}
+  .product-title{padding:16px 14px 12px}
+  .estimate-note{font-size:12px;line-height:1.5;margin:4px 12px 12px}
+}
